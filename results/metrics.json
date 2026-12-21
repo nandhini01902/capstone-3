@@ -1,0 +1,121 @@
+{
+  "boundary_models": {
+    "rules": {
+      "boundary_precision": 0.9836065573770492,
+      "boundary_recall": 0.5970149253731343,
+      "boundary_f1_exact": 0.7430340557275541,
+      "boundary_f1_pm1": 0.7438080495356036,
+      "pk": 0.24740706881165303,
+      "windowdiff": 0.28346803820329025,
+      "pairwise_f1": 0.6317761010328036,
+      "ari": 0.5923225908111849,
+      "visit_exact_match": 0.45717131474103584,
+      "latency_s_per_doc": 0.0028815001249313356,
+      "usd_per_doc": 0.0,
+      "in_tokens_per_doc": 0.0,
+      "out_tokens_per_doc": 0.0,
+      "n_docs": 400,
+      "threshold": 0.5
+    },
+    "xgboost": {
+      "boundary_precision": 0.9914586070959264,
+      "boundary_recall": 0.9384328358208955,
+      "boundary_f1_exact": 0.9642172523961662,
+      "boundary_f1_pm1": 0.9648562300319489,
+      "pk": 0.034448564443139755,
+      "windowdiff": 0.049251531969249696,
+      "pairwise_f1": 0.9427087495005992,
+      "ari": 0.9434447109109754,
+      "visit_exact_match": 0.901394422310757,
+      "latency_s_per_doc": 0.0009158259630203247,
+      "usd_per_doc": 0.0,
+      "in_tokens_per_doc": 0.0,
+      "out_tokens_per_doc": 0.0,
+      "n_docs": 400,
+      "threshold": 0.5099999999999999
+    },
+    "text_only(xgb)": {
+      "boundary_precision": 0.9300746775288526,
+      "boundary_recall": 0.8519900497512438,
+      "boundary_f1_exact": 0.8893216488153196,
+      "boundary_f1_pm1": 0.9061992859461214,
+      "pk": 0.08740797095005771,
+      "windowdiff": 0.13564079296718448,
+      "pairwise_f1": 0.8794458712740291,
+      "ari": 0.8555950424750236,
+      "visit_exact_match": 0.7370517928286853,
+      "latency_s_per_doc": 0.0009249067306518555,
+      "usd_per_doc": 0.0,
+      "in_tokens_per_doc": 0.0,
+      "out_tokens_per_doc": 0.0,
+      "n_docs": 400,
+      "threshold": 0.37999999999999995
+    },
+    "llm(MOCK heuristic)": {
+      "boundary_precision": 1.0,
+      "boundary_recall": 0.7101449275362319,
+      "boundary_f1_exact": 0.8305084745762712,
+      "boundary_f1_pm1": 0.8305084745762712,
+      "pk": 0.16031743307544222,
+      "windowdiff": 0.2043287905689979,
+      "pairwise_f1": 0.7239774675483713,
+      "ari": 0.7416889662366651,
+      "visit_exact_match": 0.5933852140077821,
+      "latency_s_per_doc": 0.0008597493171691895,
+      "usd_per_doc": 0.0,
+      "in_tokens_per_doc": 3134.02,
+      "out_tokens_per_doc": 30.0,
+      "call_latency_p50_s": 0.0008407831192016602,
+      "call_latency_p95_s": 0.010857141017913819,
+      "n_docs": 100,
+      "threshold": 0.5
+    },
+    "xgboost (same docs as LLM)": {
+      "boundary_precision": 0.9948186528497409,
+      "boundary_recall": 0.927536231884058,
+      "boundary_f1_exact": 0.96,
+      "boundary_f1_pm1": 0.9625,
+      "pk": 0.039389210274103935,
+      "windowdiff": 0.05409916127081964,
+      "pairwise_f1": 0.9180430040511063,
+      "ari": 0.9349211509278618,
+      "visit_exact_match": 0.8891050583657587,
+      "n_docs": 100,
+      "threshold": 0.5099999999999999
+    }
+  },
+  "validation": {
+    "error_catch_rate": 0.8392857142857143,
+    "false_flag_rate": 0.19226519337016573,
+    "n_visits": 1922,
+    "n_wrong": 112,
+    "n_flagged": 442,
+    "judge_human_kappa": -0.0007887907837285102,
+    "validator_auc": 0.8977308602999211,
+    "judge_diagnostics": {
+      "n": 1922,
+      "human_valid_rate": 0.9099895941727367,
+      "judge_valid_rate@0.5": 0.44849115504682624,
+      "confusion@0.5 (rows=human 0/1, cols=judge 0/1)": [
+        [
+          95,
+          78
+        ],
+        [
+          965,
+          784
+        ]
+      ],
+      "kappa@0.5": -0.0007887907837285102,
+      "judge_auc_vs_human": 0.4880889823086355,
+      "calibrated_verdict_cut": 0.15999999999999998,
+      "kappa@calibrated_cut": -0.0004710639808132022
+    },
+    "judge_used_by_validator": false,
+    "judge_calib_auc": 0.5374146202634574,
+    "judge_kind": "heuristic_judge",
+    "judge_usd": 0.0,
+    "monitoring_error_pts": 1.074856710368461
+  },
+  "embedder": "tfidf"
+}

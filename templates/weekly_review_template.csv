@@ -1,0 +1,2 @@
+week,doc_id,tp,fp,fn,stratum,weight
+2026-W01,example_document,0,0,0,all,1.0

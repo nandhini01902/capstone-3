@@ -1,0 +1,41 @@
+.venv/
+__pycache__/
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+*.py[cod]
+.coverage
+coverage/
+htmlcov/
+.ipynb_checkpoints/
+
+# Local environment and editor files
+.env
+.env.*
+!/.env.example
+.vscode/
+.idea/
+*.code-workspace
+
+# Generated test, cache, log, and temporary files
+results_*/
+logs/
+checkpoints/
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Generated model and dataset artifacts
+*.pkl
+*.pickle
+*.safetensors
+*.ckpt
+*.onnx
+*.bin
+*.zip
+data/synthetic.jsonl

@@ -1,0 +1,5 @@
+# Install only when using real SBERT, pretrained cross-encoder, or Anthropic API.
+sentence-transformers>=3.0
+torch>=2.2
+transformers>=4.40
+anthropic>=0.40

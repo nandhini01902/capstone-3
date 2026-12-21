@@ -1,0 +1,12 @@
+numpy>=1.26
+pandas>=2.0
+scikit-learn>=1.4
+xgboost>=2.0
+matplotlib>=3.8
+pytest>=8.0
+
+# Optional but recommended (real embeddings, cross-encoder, LLM baseline/judge)
+sentence-transformers>=3.0
+torch>=2.2
+transformers>=4.40
+anthropic>=0.40
